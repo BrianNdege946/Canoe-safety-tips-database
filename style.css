@@ -1,0 +1,22 @@
+h1{
+    color:blue;
+    text-align: center;
+
+}
+/* flexbox container styles */
+.container {
+  display: flex;  /* This flex property enables flex to use flexbox */
+  /* center items horizontally*/
+  justify-content: center;
+  /*center items vertically*/
+  align-items: center;
+  /*set container height*/
+  height: 122px;
+  border: 1px solid;
+}
+  /*flexbox item styles*/
+  .item {
+    padding: 20px;
+    margin: 10px;
+    background-color: rgb(165, 42, 42);
+  }

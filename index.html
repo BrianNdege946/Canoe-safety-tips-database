@@ -1,0 +1,56 @@
+<DOCTYPE html>
+<html>
+     <head>
+	      <title>Canoe safety tips homepage</title>
+         <style>
+            #greeting {
+               display: none;
+            }
+            <!--javascript can be used to enhance user interaction with the website as follows. E.g greeating the user once they visit webpage etc,dynamic website-->
+         </style>
+         <script>
+            function displayGreeting() {
+               var name= prompt ("What is your name please?");
+               if (name) {
+                  var greetingElement=
+                  document.getElementById("greeting");
+                  greetingElement.style.display= "block";
+                  greetingElement.innerHTML= "Hello, "+ name+ "Welcome to our Canoe Safety tips website. How do I help you? Yours in service, Chief Canoeist" + "!";
+               }
+            }
+         </script>
+           <link rel="stylesheet" href="STYLES.CSS">
+          <!--viewpoint ensures proper rendering in mobile devices. This is a responsive webpage-->
+           <meta name="viewpoint"
+           content="width=device-width, initial-scale=1.0">
+           <!--UTF-8, UTF is unicode transformation format 8-bit. means browser interpret text document using this encoding thus displays characters from different languages and character sets for proper web rendering. reps all characters in unicode-->
+           <meta charset="UTF-8">
+		  <meta name="description" Content="Experience the tranquility of great outdoor with our classic canoe.Crafted with precision and durability in mind, this timeless vessel is your ticket to adventure on water">
+		  </head>
+		  <body>
+
+         <img src="IMAGES.webp" width="400" height="122" alt="Canoe safety tips for canoeists Logo">  
+            
+            <h1>Canoe safety tips for canoeists</h1>
+            <section>
+               <button
+               onclick="displayGreeting()"> OUR SUPER CANOISTS: BRIAN,IVY and JOJO, Greet and welcome me in your website!</button>
+               <div id="greeting"></div>
+                  <h3>Built to last. Our canoe feature robust hull that slices through water with ease. Made from high quality materias for durability and reliability ensuring navigation with confidence!</h3> 
+                  <p><em>Built to last</em> Whether you are seasoned paddler or novice explorer, our canoe delivers exceptional performance. streamlined design and responsive handling make it suitable for variety of activities with safety.</P>
+                 <p>Your safety is our passion and we take it very seriously.</p>
+            </section>
+             <a href="SAFETY TIPS.html">Interested in learning our canoe safety tips? Click here!</a>
+
+             <!--# is used as URL identifier to refer to specific sections of webpage thus responsive webpage. if user clicks go to logo, it would scroll to logo-->
+             <a href="#logo">go to logo</a>
+             <section id="logo"></section>
+
+             <iframe width="200" height="100" src="https://www.youtube.com/embed/bNlnEOblxLw?si=x0Pns8nCp3lrvxA-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+             <script src="https://www.youtube.com/iframe_api"></script>
+
+             <a href="BOOK.html">Book a canoe with us today. Click here for booking a canoe</a>
+             
+          </body>
+ </html>
+
